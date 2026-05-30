@@ -115,8 +115,8 @@ export default function Home() {
                 <div className="absolute -inset-3 rounded-3xl bg-gradient-to-br from-[#2EA84E]/20 to-[#1B6FB0]/20 blur-xl" />
                 <div className="relative rounded-2xl overflow-hidden ring-1 ring-slate-200 shadow-2xl">
                   <img
-                    src={IMAGES.dataCenter}
-                    alt="Enterprise data centre"
+                    src={IMAGES.cybersecurity}
+                    alt="Cybersecurity & intelligent infrastructure"
                     className="w-full h-[460px] object-cover"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-[#0F172A]/60 via-transparent to-transparent" />

@@ -246,7 +246,7 @@ export const TEAM = [
 export const IMAGES = {
   hero: "https://images.pexels.com/photos/17489163/pexels-photo-17489163.jpeg",
   cybersecurity:
-    "https://images.unsplash.com/photo-1751448555253-f39c06e29d82?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMjh8MHwxfHNlYXJjaHwzfHxjeWJlcnNlY3VyaXR5JTIwc2hpZWxkJTIwdGVjaG5vbG9neXxlbnwwfHx8fDE3ODAxMzkyNTN8MA&ixlib=rb-4.1.0&q=85",
+    "https://images.unsplash.com/photo-1518770660439-4636190af475?fm=jpg&q=80&w=1600&auto=format&fit=crop&ixlib=rb-4.1.0",
   team:
     "https://images.unsplash.com/photo-1573164574572-cb89e39749b4?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzF8MHwxfHNlYXJjaHwxfHxidXNpbmVzcyUyMHByb2Zlc3Npb25hbHMlMjBtZWV0aW5nJTIwZW50ZXJwcmlzZXxlbnwwfHx8fDE3ODAxMzkyNTN8MA&ixlib=rb-4.1.0&q=85",
   pharma:
