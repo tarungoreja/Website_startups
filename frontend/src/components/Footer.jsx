@@ -85,7 +85,7 @@ export default function Footer() {
               </li>
               <li className="flex items-start gap-3">
                 <MapPin size={16} className="mt-0.5 text-[#4FA3E0]" />
-                <span className="text-slate-300">India · Serving Globally</span>
+                <span className="text-slate-300">Indore, MP, India</span>
               </li>
             </ul>
           </div>

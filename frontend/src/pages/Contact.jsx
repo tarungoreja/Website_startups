@@ -134,7 +134,7 @@ export default function Contact() {
                       Headquarters
                     </div>
                     <span className="text-sm font-medium text-[#0F172A]">
-                      India · Serving Globally
+                      Indore, MP, India
                     </span>
                   </div>
                 </li>
