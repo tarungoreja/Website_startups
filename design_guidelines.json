@@ -1,0 +1,161 @@
+{
+  "project_info": {
+    "name": "GridSafe Technologies",
+    "type": "corporate B2B technology services company website",
+    "theme_choice": "Light theme with brand green/blue accents",
+    "archetype": "Archetype 4 (Swiss & High-Contrast) adapted for B2B/Enterprise",
+    "domain": "IT Infrastructure, Cybersecurity, Cloud, Smart Governance"
+  },
+  "design_system": {
+    "colors": {
+      "primary_green": "#2EA84E",
+      "primary_blue": "#1B6FB0",
+      "background_base": "#F8FAFC",
+      "surface_white": "#FFFFFF",
+      "surface_subtle": "#F1F5F9",
+      "text_heading": "#0F172A",
+      "text_body": "#475569",
+      "text_muted": "#64748B",
+      "border": "#E2E8F0"
+    },
+    "typography": {
+      "heading_font": "Outfit, sans-serif",
+      "body_font": "IBM Plex Sans, sans-serif",
+      "scales": {
+        "h1": "text-4xl sm:text-5xl lg:text-6xl tracking-tight font-bold text-[#0F172A]",
+        "h2": "text-2xl sm:text-3xl lg:text-4xl tracking-tight font-semibold text-[#0F172A]",
+        "h3": "text-xl sm:text-2xl font-medium text-[#0F172A]",
+        "h4": "text-lg sm:text-xl font-medium text-[#0F172A]",
+        "body": "text-base leading-relaxed text-[#475569]",
+        "label": "text-xs tracking-[0.2em] uppercase font-semibold text-[#64748B]"
+      }
+    },
+    "layout_spacing": {
+      "container": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",
+      "section_gap": "py-20 md:py-32",
+      "card_padding": "p-8 md:p-10",
+      "radius": "rounded-xl"
+    },
+    "surfaces": {
+      "glass_header": "backdrop-blur-xl bg-white/80 border-b border-slate-200",
+      "card_default": "bg-white border border-slate-200 rounded-xl shadow-sm hover:shadow-md transition-all duration-300",
+      "dark_band": "bg-[#0F172A] text-white"
+    },
+    "components": {
+      "button_primary": "inline-flex items-center justify-center bg-[#2EA84E] text-white font-medium px-6 py-3 rounded-md hover:bg-[#258B40] transition-colors focus:ring-2 focus:ring-[#2EA84E] focus:ring-offset-2",
+      "button_secondary": "inline-flex items-center justify-center bg-white text-[#0F172A] border border-slate-200 font-medium px-6 py-3 rounded-md hover:bg-slate-50 transition-colors focus:ring-2 focus:ring-slate-200 focus:ring-offset-2",
+      "data_testid_requirements": "All interactive elements must include a data-testid attribute in kebab-case (e.g., 'nav-home-link', 'hero-cta-button')."
+    }
+  },
+  "media": {
+    "logo": {
+      "url": "https://customer-assets.emergentagent.com/job_38218a60-c5cb-477d-a8bd-17b45e51ff0a/artifacts/xifizf8r_Gridsafe.jfif",
+      "alt": "GridSafe Technologies Logo"
+    },
+    "images": {
+      "hero_bg": "https://images.pexels.com/photos/17489163/pexels-photo-17489163.jpeg",
+      "cybersecurity": "https://images.unsplash.com/photo-1751448555253-f39c06e29d82?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMjh8MHwxfHNlYXJjaHwzfHxjeWJlcnNlY3VyaXR5JTIwc2hpZWxkJTIwdGVjaG5vbG9neXxlbnwwfHx8fDE3ODAxMzkyNTN8MA&ixlib=rb-4.1.0&q=85",
+      "enterprise_team": "https://images.unsplash.com/photo-1573164574572-cb89e39749b4?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzF8MHwxfHNlYXJjaHwxfHxidXNpbmVzcyUyMHByb2Zlc3Npb25hbHMlMjBtZWV0aW5nJTIwZW50ZXJwcmlzZXxlbnwwfHx8fDE3ODAxMzkyNTN8MA&ixlib=rb-4.1.0&q=85",
+      "pharma_tech": "https://images.unsplash.com/photo-1582560475093-ba66accbc424?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA0MTJ8MHwxfHNlYXJjaHwyfHxwaGFybWElMjBtYW51ZmFjdHVyaW5nJTIwbGFib3JhdG9yeSUyMHRlY2h8ZW58MHx8fHwxNzgwMTM5MjUzfDA&ixlib=rb-4.1.0&q=85",
+      "smart_city": "https://images.pexels.com/photos/19259828/pexels-photo-19259828.jpeg",
+      "data_center": "https://images.unsplash.com/photo-1680992046626-418f7e910589?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzZ8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBkYXRhJTIwY2VudGVyJTIwc2VydmVyJTIwcm9vbXxlbnwwfHx8fDE3ODAxMzkyNTN8MA&ixlib=rb-4.1.0&q=85"
+    }
+  },
+  "page_layouts": {
+    "global": {
+      "navigation": "Sticky top bar, glassmorphism. Logo on left. Links (Home, Services, About, Contact) centered. Primary CTA 'Contact Us' on right.",
+      "footer": "Simple corporate footer. Logo, copyright, basic links, contact info (+91-91311 98768, info@gridsafetechnologies.in)."
+    },
+    "home": {
+      "sections": [
+        {
+          "name": "Hero",
+          "layout": "Centered alignment or split (text left, abstract shape right). If using bg image, use max bg-white/40 or bg-slate-900/60 overlay to ensure text contrast. Tagline: 'Intelligent Digital Infrastructure | Smart Governance | Enterprise Transformation'. CTA buttons.",
+          "data_testid": "home-hero-section"
+        },
+        {
+          "name": "Stats Band",
+          "layout": "Full width dark band (#1B6FB0 or #0F172A background) with 4 key metrics/pillars. White text.",
+          "data_testid": "home-stats-band"
+        },
+        {
+          "name": "Services Overview",
+          "layout": "Grid of 6 bento-style cards. Each card highlights one service (Infrastructure & Networking, Cloud Solutions, Cybersecurity, Enterprise Platforms, Managed Services & AMC, AI Innovations).",
+          "data_testid": "home-services-grid"
+        },
+        {
+          "name": "AuditXpert AI Spotlight",
+          "layout": "Side-by-side split. Left: Image of Pharma tech/Dashboard. Right: Content detailing 'AI-Powered Audit Readiness & Compliance Platform'. Button to learn more.",
+          "data_testid": "home-auditxpert-section"
+        },
+        {
+          "name": "Industries Served",
+          "layout": "Grid or smooth marquee showing icons/images for Government, Healthcare, Manufacturing, Education, Public Safety.",
+          "data_testid": "home-industries-section"
+        },
+        {
+          "name": "Why GridSafe",
+          "layout": "4-column layout detailing differentiators (e.g. Trust, AI-First, End-to-End, Global Standard).",
+          "data_testid": "home-why-us-section"
+        },
+        {
+          "name": "CTA Banner",
+          "layout": "Full width colored banner (GridSafe Green). Large text encouraging contact.",
+          "data_testid": "home-cta-banner"
+        }
+      ]
+    },
+    "services": {
+      "sections": [
+        {
+          "name": "Header",
+          "layout": "Generous top padding, large heading 'Our Services & Innovations'.",
+          "data_testid": "services-header"
+        },
+        {
+          "name": "Service Portfolios",
+          "layout": "Vertical list or large alternating side-by-side cards for the 5 main services. Use icons and bullet points for details.",
+          "data_testid": "services-portfolio-list"
+        },
+        {
+          "name": "Innovation Roadmap",
+          "layout": "Grid of small cards highlighting AI-Assisted Compliance, Digital Governance, Intelligent Monitoring, Workflow Automation.",
+          "data_testid": "services-innovation-roadmap"
+        },
+        {
+          "name": "AuditXpert Deep Dive",
+          "layout": "Dedicated section at bottom with distinct background color. Detailed feature list of AuditXpert.",
+          "data_testid": "services-auditxpert-deep-dive"
+        }
+      ]
+    },
+    "about": {
+      "sections": [
+        {
+          "name": "Header & Mission/Vision",
+          "layout": "Split layout. Mission on left, Vision on right. Clean typography.",
+          "data_testid": "about-mission-vision"
+        },
+        {
+          "name": "Team",
+          "layout": "3-column grid for Co-founders. Use placeholder professional avatars or icons if images not available. Details for Mohanish Gulati, Aruna Punjabi, and Geetika Dumbhare.",
+          "data_testid": "about-team-grid"
+        }
+      ]
+    },
+    "contact": {
+      "sections": [
+        {
+          "name": "Contact Split",
+          "layout": "Left: Contact Info (Phone: +91-91311 98768, Email: info@gridsafetechnologies.in, Web: www.gridsafetechnologies.in). Right: Contact Form (Name, Email, Company, Message). Use Shadcn customized inputs.",
+          "data_testid": "contact-split-section"
+        }
+      ]
+    }
+  },
+  "technical_instructions": {
+    "styling": "Use pure HTML/Tailwind for marketing layouts. Use customized Shadcn for forms/buttons/cards. Avoid default Vercel-look.",
+    "fonts": "Import Outfit and IBM Plex Sans via Google Fonts.",
+    "icons": "Use lucide-react for all icons."
+  }
+}
