@@ -21,7 +21,7 @@ function App() {
           </Routes>
         </Layout>
       </BrowserRouter>
-      <Toaster position="top-right" richColors />
+      <Toaster position="top-center" richColors />
     </div>
   );
 }
