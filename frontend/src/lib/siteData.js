@@ -222,12 +222,13 @@ export const TEAM = [
   },
   {
     name: "Aruna Punjabi",
-    role: "Co-Founder & Director",
+    role: "Co-Founder & Chief Technology Officer",
     initials: "AP",
     bio: [
-      "Aruna Punjabi is a seasoned accounting professional with 17 years of comprehensive experience in accounting and finance across multinational corporations and diverse business environments.",
-      "Her career spans work with leading MNCs in India from 2008 to 2018, followed by extensive experience in the United States through 2025, where she gained deep insights into US business practices and regulatory requirements.",
-      "Currently based in India, Aruna founded Altiora Business Solutions to provide best-in-class accounting services to US companies, helping them close operational gaps and optimize their financial processes with the perfect blend of expertise, efficiency, and cost-effectiveness.",
+      "Aruna Punjabi is a visionary technology leader and executive-ready Co-Founder & Chief Technology Officer (CTO) who brings over 16 years of world-class expertise in scaling data ecosystems and driving corporate innovation. A cornerstone of her executive profile is her extensive on-site US experience spanning over a decade, where she served as a trusted senior advisor to major US insurance, retail, and financial enterprises. Having directly managed multi-year engagements for Fortune-scale clients in major tech hubs like Los Angeles, Aruna possesses a proven track record of aligning complex engineering frameworks with high-level business goals, engaging CXOs, and shaping high-value technical deals.",
+      "As an elite architect, her technical foundation is rooted in vast enterprise data warehousing and cloud modernization mastery. Aruna has successfully spearheaded massive legacy-to-cloud transformation blueprints — including moving over 550+ TB of critical enterprise data with zero loss — while modernizing legacy setups into high-performance environments built on Snowflake, AWS, Azure, and DBT. This deep domain experience is further amplified by her entrepreneurial mindset; she has co-created proprietary software accelerators and launched strategic analytics platforms that directly generated hundreds of thousands of dollars in incremental revenue.",
+      "Positioning herself at the bleeding edge of technology, Aruna seamlessly integrates next-generation innovations by expanding into Advanced AI, Generative AI, and Agentic AI capabilities. Backed by structured elite upskilling, including an upcoming AI program from IIT Madras, she is uniquely equipped to design future-ready data architectures that leverage intelligence-driven automation.",
+      "Blending massive cloud data engineering experience with cross-border leadership and artificial intelligence strategy, Aruna stands as the ideal co-founder to scale a modern tech enterprise from the ground up.",
     ],
   },
   {
