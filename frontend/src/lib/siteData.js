@@ -234,8 +234,12 @@ export const TEAM = [
     name: "Geetika Dumbhare",
     role: "Co-Founder & Director",
     initials: "GD",
-    bio: ["Bio coming soon."],
-    placeholder: true,
+    bio: [
+      "Geetika Dumbhare is a business leader with extensive experience in government projects, public-sector engagements, strategic partnerships, and large-scale technology initiatives. With a strong background in government business development and project execution, she has been associated with the successful acquisition and management of multi-crore projects across state and central government departments.",
+      "Over the years, she has developed expertise in government procurement, tendering, stakeholder engagement, consortium building, public-private partnership models, and enterprise technology solutions. Her experience spans digital governance platforms, IT infrastructure projects, skill development programs, resource augmentation initiatives, and technology-driven public-sector transformation.",
+      "As Co-Founder and Director of GridSafe Technologies, Geetika plays a key role in driving strategic growth, government relations, business expansion, and large-scale project opportunities. She is actively involved in building partnerships, identifying emerging opportunities, and supporting the company's vision of delivering intelligent digital infrastructure, smart governance solutions, enterprise technology services, and AI-enabled transformation initiatives.",
+      "Her strong understanding of public-sector ecosystems, combined with a results-oriented approach to execution and stakeholder management, contributes significantly to GridSafe's mission of enabling technology-led modernization across government, enterprise, healthcare, education, and regulated industries.",
+    ],
   },
 ];
 
